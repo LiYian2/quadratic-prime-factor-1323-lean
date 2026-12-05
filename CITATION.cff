@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this software artifact when using the formalization."
+type: software
+title: "A Lean 4 Formalization of the 1.323 Bound for the Largest Prime Factor of n^2 + 1"
+authors:
+  - name: LiYian2
+    website: https://github.com/LiYian2
+version: 1.0.0
+date-released: "2026-12-06"
+license: Apache-2.0
+repository-code: https://github.com/LiYian2/quadratic-prime-factor-1323-lean
+abstract: >-
+  Lean 4 and Mathlib source code proving that the largest prime factor of
+  n^2 + 1 exceeds n^1.323 for infinitely many natural numbers n.
+  The artifact reproduces the authoritative Goldbach Research Desk publication
+  of L-quadratic-primes-lpf-baseline.
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal proof
+  - analytic number theory
+  - largest prime factor
+  - quadratic polynomial
+  - Buchstab sieve
+  - n^2 + 1

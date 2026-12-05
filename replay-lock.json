@@ -1,0 +1,96 @@
+{
+  "upstream": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+  "published_sha": "a487d21a933eb12d4a4e1e4593062d1a8a1c080c",
+  "task": "L-quadratic-primes-lpf-baseline",
+  "theorem": "Conjectures.QuadraticPrimes.LpfBaseline",
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "configuration": [
+    {
+      "path": "lean/lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "sha256": "9210c88cb9f69706aa3c9f7a768749398d5a2f5ddec134b7b699c8764d118819"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "sha256": "417bd1396920d57f7b887c0716a110ab4cab2e66302f5f5537136009168628d0"
+    }
+  ],
+  "community": [
+    {
+      "path": "lean/Conjectures/Goldbach/FareyHyperbolaRectangles.lean",
+      "sha256": "556801fae1aa9aae44b1bad1933d207803067073b345870508bb9485a834ca47"
+    },
+    {
+      "path": "lean/Conjectures/Goldbach/RoughFifthMass.lean",
+      "sha256": "b8f46d9b17ca4aba9ee16ec9d22d124d4763a57b59aacbde50837083eab92f24"
+    },
+    {
+      "path": "lean/Conjectures/Cuts/Refute359fb2bfba7687230b3e5a26.lean",
+      "sha256": "b63a33c79ed656f02cc7867dabc9ad4ed029ec277f817b38764221cbacb05741"
+    },
+    {
+      "path": "lean/Conjectures/Cuts/Cut3518a78d6c3ef2389da9b421.lean",
+      "sha256": "975214e5f6045fdd69ce26ed3db9a36ced9b51686be7f0848716e43a175f150e"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LeventDyadicLogAbsorption.lean",
+      "sha256": "d962e03714e0db5e4101a2f3c9a812fb660f9a74a9f520aa55a394f75751851d"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/MidRepeatBlockCost.lean",
+      "sha256": "7a008e345826819bc932000410e7b00292678dbc2e7e2d28ef8a3b825123c804"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/SmallPrimeMass.lean",
+      "sha256": "85e8c6aca0575dc5346307beec491290a461c3a0e83e76f323168b268807406f"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/TotalMassLower.lean",
+      "sha256": "d2762357fad2c1064773c4d3f80935b4ab580c0b1bc66e6c988249011bad447e"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LeventFixedACrtDensity.lean",
+      "sha256": "11bab655942348af69bb81d2566af8eaeeeb6b4e17fc6b6e6ea1a7ae12a60e00"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LeventFixedAPrimePowerRoots.lean",
+      "sha256": "e7e7e4b87ac41bc22e765c32ed7fc8b4469739818059b0f6b0a4b4dcfbecf25d"
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LeventRootCardSplitting.lean",
+      "sha256": "4fe6e4ae33f4eb39914cfd50877c22107594fdc988577299be1029d9ed165997"
+    }
+  ],
+  "proof": [
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LpfBaseline/LpfSieveCore.lean",
+      "sha256": "866cd41fee9fde5c1f2a43e98b8c6f2047f318fb9e89908f9db18f9c673de482",
+      "bytes": 1520529
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LpfBaseline/LpfNumericalCertificate.lean",
+      "sha256": "acc11ce84ba0b2fd968d7d45b9190a8e580e1792b77bc090056b4e7b43a1fbac",
+      "bytes": 14729
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LpfBaseline/LpfAutomorphicKernel.lean",
+      "sha256": "616d2281be7f4984b8abcb30d69a9ee434fc0b4eeb3cd00eb88e9cd326f35748",
+      "bytes": 1353490
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LpfBaseline/LpfAnalyticRemainder.lean",
+      "sha256": "3de697d0b171d1c730ffc2fd48bb005193397ad0e43b78136625f3c2bf1a8d7b",
+      "bytes": 732506
+    },
+    {
+      "path": "lean/Conjectures/QuadraticPrimes/LpfBaseline.lean",
+      "sha256": "b07211fdc2856d6809022e7db23cb6802c8b3c1baefb6a4683348b41c1c0801f",
+      "bytes": 27469
+    }
+  ]
+}
